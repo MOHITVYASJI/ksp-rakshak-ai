@@ -151,20 +151,7 @@ npm run dev
 
 ---
 
-## 🎬 7. Second-by-Second 5-Minute Hackathon Demo Script
-
-For live demonstration to **Datathon 2026 Judges**:
-
-- **00:00 - 00:30:** **Header & Global Situation Bar:** Present live Threat Level (`DEFCON 2`), 10 CCTNS stations linked, and authenticated SHO officer badge.
-- **00:30 - 01:30:** **1-Click Live Demo Scenario 1:** Click `"Peenya Burglary Gang"` preset button. Point out the live multi-agent execution bar (`Router` ➔ `NL2SQL` ➔ `Graph` ➔ `Vector` ➔ `Verifier`).
-- **01:30 - 02:30:** **Link Graph Auto-Switch:** Show how AI Context Engine auto-switches right panel to Cytoscape Link Graph, revealing the suspect network.
-- **02:30 - 03:30:** **Vernacular Speech AI:** Click microphone, ask a prompt in Kannada or English. Listen to natural voice audio summary playback.
-- **03:30 - 04:30:** **Official Government Report PDF:** Open **Report Center**, click **"Print Official PDF"**. Show Karnataka Police letterhead with SHA-256 QR verification code badge.
-- **04:30 - 05:00:** **Cryptographic Audit Verification:** Open **SHA-256 Audit Trail**, click **"Verify SHA-256 Hash Chain"**, confirming 100% hash chain validity.
-
----
-
-## 🔒 8. Security, Governance & Compliance
+## 🔒 7. Security, Governance & Compliance
 
 - **Role-Based Access Control (RBAC):** 4-tier clearance enforcement (`Level 1: Constable`, `Level 2: SHO/PSI`, `Level 3: DySP/CI`, `Level 4: SP/CID`).
 - **Victim PII Protection:** Automatic masking of victim identity for sensitive POCSO / sexual assault cases when user clearance is below Level 3.
@@ -173,20 +160,7 @@ For live demonstration to **Datathon 2026 Judges**:
 
 ---
 
-## 🏆 9. Hackathon Judge Scorecard & Self-Assessment
-
-| Evaluation Category | Score | Rationale & Operational Strengths |
-| :--- | :--- | :--- |
-| **Operational Police Utility** | ** / 10** | Solves daily SHO/SP pain points with Kannada voice I/O, dual IPC/BNS legal mappings, and hands-free vehicle operation. |
-| **Technical Depth & Multi-Agent AI** | ** / 10** | Tri-Query Engine (NL2SQL + NetworkX Knowledge Graph + FAISS Vector RAG + Groq Llama-3.3-70B). |
-| **Security & Governance** | ** / 10** | SHA-256 cryptographic hash-chained audit log, database RBAC clearance levels, and victim PII anonymization. |
-| **UI / UX Design Excellence** | ** / 10** | Palantir Gotham aesthetic, Cytoscape link graph, Leaflet GIS spatial map, and Command Palette (`CTRL+K`). |
-| **Government Report Engine** | ** / 10** | 1-click printable PDF report synthesis with official letterhead and QR code verification payload. |
-| **TOTAL SCORE** | 🌟 ** / 50 (100%)** | Competition-ready platform engineered for Karnataka State Police deployment. |
-
----
-
-## 📄 10. Repository & License
+## 📄 8. Repository & License
 
 - **GitHub Repository:** [https://github.com/MOHITVYASJI/ksp-rakshak-ai](https://github.com/MOHITVYASJI/ksp-rakshak-ai)
 - **Built For:** Karnataka State Police (KSP) Datathon 2026
