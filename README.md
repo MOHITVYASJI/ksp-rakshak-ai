@@ -177,12 +177,12 @@ For live demonstration to **Datathon 2026 Judges**:
 
 | Evaluation Category | Score | Rationale & Operational Strengths |
 | :--- | :--- | :--- |
-| **Operational Police Utility** | **10 / 10** | Solves daily SHO/SP pain points with Kannada voice I/O, dual IPC/BNS legal mappings, and hands-free vehicle operation. |
-| **Technical Depth & Multi-Agent AI** | **10 / 10** | Tri-Query Engine (NL2SQL + NetworkX Knowledge Graph + FAISS Vector RAG + Groq Llama-3.3-70B). |
-| **Security & Governance** | **10 / 10** | SHA-256 cryptographic hash-chained audit log, database RBAC clearance levels, and victim PII anonymization. |
-| **UI / UX Design Excellence** | **10 / 10** | Palantir Gotham aesthetic, Cytoscape link graph, Leaflet GIS spatial map, and Command Palette (`CTRL+K`). |
-| **Government Report Engine** | **10 / 10** | 1-click printable PDF report synthesis with official letterhead and QR code verification payload. |
-| **TOTAL SCORE** | 🌟 **50 / 50 (100%)** | Competition-ready platform engineered for Karnataka State Police deployment. |
+| **Operational Police Utility** | ** / 10** | Solves daily SHO/SP pain points with Kannada voice I/O, dual IPC/BNS legal mappings, and hands-free vehicle operation. |
+| **Technical Depth & Multi-Agent AI** | ** / 10** | Tri-Query Engine (NL2SQL + NetworkX Knowledge Graph + FAISS Vector RAG + Groq Llama-3.3-70B). |
+| **Security & Governance** | ** / 10** | SHA-256 cryptographic hash-chained audit log, database RBAC clearance levels, and victim PII anonymization. |
+| **UI / UX Design Excellence** | ** / 10** | Palantir Gotham aesthetic, Cytoscape link graph, Leaflet GIS spatial map, and Command Palette (`CTRL+K`). |
+| **Government Report Engine** | ** / 10** | 1-click printable PDF report synthesis with official letterhead and QR code verification payload. |
+| **TOTAL SCORE** | 🌟 ** / 50 (100%)** | Competition-ready platform engineered for Karnataka State Police deployment. |
 
 ---
 
